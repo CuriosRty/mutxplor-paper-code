@@ -263,7 +263,7 @@ The [model-development record](Script/Train/README.md) contains the research scr
 
 ## Source Data, citation, and support
 
-The release-associated datasets, including the 1:30 and 1:200 WES-supporting:WES-non-supporting training subsets and the paper's figure Source Data, have been deposited in Figshare. The public record URL and DOI will be added after the deposited item is published. The formal article citation and archived software DOI will be added after publication/deposition.
+The paper's figure Source Data are publicly archived in Figshare under CC BY 4.0: [https://doi.org/10.6084/m9.figshare.33201573.v1](https://doi.org/10.6084/m9.figshare.33201573.v1). The full 1:30 and 1:200 WES-supporting:WES-non-supporting model-training subsets are not included in this source-code repository; their archival Figshare location will be added when available. The formal article citation and archived software DOI will be added after publication/deposition.
 
 MutXplor was developed by Tianyuan Ren (`392603151drcn@gmail.com`). Please use this repository's GitHub Issues page for questions and reproducibility reports.
 

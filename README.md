@@ -46,7 +46,8 @@ Conda environment specifications are provided for [preprocessing](environment-pr
 ## Data availability
 
 - De-identified example inputs, expected outputs, and the sanitization scope are documented in [1.MutXplor/test_data](1.MutXplor/test_data/README.md).
-- The release-associated datasets, including the 1:30 and 1:200 WES-supporting:WES-non-supporting training subsets and the paper's figure Source Data, have been deposited in Figshare. The public record URL and DOI will be added here after the deposited item is published.
+- The paper's figure Source Data are publicly archived in Figshare under CC BY 4.0: [https://doi.org/10.6084/m9.figshare.33201573.v1](https://doi.org/10.6084/m9.figshare.33201573.v1).
+- The full 1:30 and 1:200 WES-supporting:WES-non-supporting model-training subsets are not included in this source-code repository. Their archival Figshare location will be added here when available.
 - Large sequencing datasets used in the study remain available from the repositories and accessions reported in the manuscript.
 
 ## Citation
