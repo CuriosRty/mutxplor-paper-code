@@ -1,0 +1,2 @@
+Total_reads	Pass_reads	CB_not_found	CB_not_matched	nM;RE_not_matched	NH;MAPQ;RE_not_matched	RE_not_matched	nM;NH;MAPQ;RE_not_matched	nM	Total_time	Type_Counts	Type_seq_Counts
+1158	218	10	641	24	11	241	5	8	0.02	{'Tumor': 116, 'Normal': 114}	{'Tumor': 112, 'Normal': 106}

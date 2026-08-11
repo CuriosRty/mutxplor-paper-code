@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local configuration and environments
+config.sh
+resources.sh
+.env
+.venv/
+venv/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local test runs; expected outputs under test_data/test_output remain versioned
+1.MutXplor/test_data/test_run/

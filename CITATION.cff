@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use MutXplor, please cite this software release and the associated article."
+title: "MutXplor"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Ren"
+    given-names: "Tianyuan"
+    email: "392603151drcn@gmail.com"
+repository-code: "https://github.com/CuriosRty/mutxplor-paper-code"
+license: "MIT"
+keywords:
+  - "single-cell RNA sequencing"
+  - "somatic mutation"
+  - "single-nucleotide variant"
+  - "machine learning"
+abstract: "MutXplor is a machine-learning workflow for de novo detection of somatic single-nucleotide variants from single-cell RNA sequencing data."
