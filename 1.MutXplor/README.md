@@ -4,6 +4,8 @@ This directory contains the four-step MutXplor inference workflow, the bundled t
 
 [Return to the repository README](../README.md).
 
+**For accelerated inference**, use the [v1.1.0 guide](FAST.md) and [WorkFlow_exact.sh](WorkFlow_exact.sh). It accepts the same BAM, cell annotations and reference resources and requires a fresh output directory. The commands below describe the original [WorkFlow.sh](WorkFlow.sh) for reproducibility.
+
 ## Workflow overview
 
 | Step | Script | Purpose | Main output |
@@ -39,10 +41,10 @@ conda create -n MutXplor-Inference python=3.11.9 pip
 conda activate MutXplor-Inference
 python -m pip install \
   pycaret==3.3.2 pandas==2.1.4 scikit-learn==1.4.2 \
-  numpy==1.26.4 scipy==1.11.4 joblib==1.3.2
+  numpy==1.26.4 scipy==1.11.4 joblib==1.3.2 xgboost==2.1.0
 ```
 
-The bundled model is [MutXplor_model_v1.0.pkl](Script/MutXplor_model_v1.0.pkl). A working inference environment should still be exported and tested before the archived release.
+The bundled model is [MutXplor_model_v1.0.pkl](Script/MutXplor_model_v1.0.pkl). Both entry points use this model by default.
 
 ## Required inputs
 

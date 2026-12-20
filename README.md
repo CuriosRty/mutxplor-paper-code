@@ -15,6 +15,8 @@ The reproduction directories are provided for transparency and are not invoked b
 
 ## Quick start
 
+**New in v1.1.0** — [WorkFlow_exact.sh](1.MutXplor/WorkFlow_exact.sh) accelerates Steps 1–3 and uses the original Step 4 model. The [accelerated workflow guide](1.MutXplor/FAST.md) covers full samples, reusable reference indexes, and output verification. [WorkFlow.sh](1.MutXplor/WorkFlow.sh) remains available for the v1.0 workflow.
+
 See the [core workflow README](1.MutXplor/README.md) for complete input formats, external resources, environment notes, commands, and expected outputs.
 
 The included wrapper expects two Conda environments, named `MutXplor-Pre` and `MutXplor-Inference` by default, plus three user-supplied GRCh38 resources:
@@ -23,7 +25,7 @@ The included wrapper expects two Conda environments, named `MutXplor-Pre` and `M
 2. a GRCh38 RNA-editing-site table whose first two tab-delimited columns are chromosome and 1-based position;
 3. the GATK hg38 Panel of Normals as a VCF or gzip-compressed VCF.
 
-After preparing those resources:
+Run the three intervals of the de-identified example after preparing the resources and environments.
 
 ```bash
 cd 1.MutXplor
@@ -32,10 +34,12 @@ export MUTXPLOR_REF_FASTA=/absolute/path/to/GRCh38.fa
 export MUTXPLOR_RNA_EDITING=/absolute/path/to/rna_editing.hg38.tsv
 export MUTXPLOR_PON_VCF=/absolute/path/to/1000g_pon.hg38.vcf.gz
 
-bash WorkFlow.sh
+MUTXPLOR_MODE=fast MUTXPLOR_BED="$PWD/test_data/Example.bed" \
+  MUTXPLOR_OUTPUT_DIR="$PWD/test_data/test_run/example-fast" \
+  bash WorkFlow_exact.sh
 ```
 
-By default, results are written to `1.MutXplor/test_data/test_run/`. Reference outputs from the supplied example are available under [test_data/test_output](1.MutXplor/test_data/test_output/).
+Choose a fresh output directory on each run. The BED selection above applies only to this example command. Reference outputs are available under [test_data/test_output](1.MutXplor/test_data/test_output/).
 
 ## Software environment
 
